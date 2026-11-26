@@ -15,6 +15,14 @@
 
 <sub>配套技能的来源与使用说明，见 my-skills 仓库。</sub>
 
+## 工坊手记 ·《坐得很好，请再坚持一下》
+
+画师正在给一只黄梨添梗，模特还规规矩矩地坐着。画到最后，我们留下了两双眼睛。你会选哪一双？
+
+[![两版奶蛙眼神并排对照，点击阅读工坊手记](assets/artworks/naiwa-pear-portrait/face-comparison.png)](https://github.com/32w32w/32w32w/blob/main/notes/naiwa-pear-portrait.md)
+
+[读手记《画师在画梨，奶蛙在看什么？》](https://github.com/32w32w/32w32w/blob/main/notes/naiwa-pear-portrait.md)
+
 ## 工坊手记 ·《闭馆以后》
 
 美术馆关门以后，挂在隔壁的两幅画会串门吗？
